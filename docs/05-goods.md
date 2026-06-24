@@ -5,7 +5,7 @@
 ## Схема и принципы
 
 ```jsonc
-// data/goods/steel.json
+// data/products/steel.json
 {
   "id": "steel",                   // машинное имя + основа ключей перевода
   "tier": "intermediate",          // raw | intermediate | final | service — тег структуры, НЕ правило потребления
@@ -17,7 +17,7 @@
 }
 ```
 
-- **Имени в данных нет.** `id` — это и ключ перевода: `goods.<id>.name`, `goods.<id>.desc`. Тексты RU/EN — в `data/locales/`, не в `Capita.Core`. Headless печатает `id`.
+- **Имени в данных нет.** `id` — это и ключ перевода: `products.<id>.name`, `products.<id>.desc`. Тексты RU/EN — в `data/locales/`, не в `Capita.Core`. Headless печатает `id`.
 - **`tier`** — положение в цепочке, не «кто покупает». Покупателя задаёт `household_demand_weight` + цена.
 - **`depletable`** — особая механика сырья из недр (Фаза 2+, через модификатор). Агро-сырьё (зерно, хлопок) возобновляемо → `false`.
 - **`storable: false`** у услуг и электричества — их `supply` за тик = только произведённое сейчас.

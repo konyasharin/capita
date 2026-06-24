@@ -6,14 +6,14 @@
 
 ---
 
-## 1. Товары (Goods) `[MVP]`
+## 1. Товары (Products) `[MVP]`
 
 Товар — базовая единица экономики. Описывается данными, не кодом.
 
 ```jsonc
-// data/goods/steel.json
+// data/products/steel.json
 {
-  "id": "steel",                   // = имя файла и основа ключа перевода goods.steel.name
+  "id": "steel",                   // = имя файла и основа ключа перевода products.steel.name
   "tier": "intermediate",          // raw | intermediate | final | service
   "start_price": 40,               // якорь стартовой цены в локальной валюте (НЕ фикс)
   "household_demand_weight": 0.02, // базовое предпочтение населения (0 = напрямую не берут)
@@ -22,7 +22,7 @@
 }
 ```
 
-> **Имени в данных нет** — берётся из переводов по `id` (`goods.<id>.name`), тексты RU/EN в `data/locales/`, не в `Capita.Core`. Полей `category`/`is_tradable` нет: тик их не использует — добавим, когда появятся UI-группировка и торговля (Фаза 1/2). Полный каталог товаров — `05-goods.md`.
+> **Имени в данных нет** — берётся из переводов по `id` (`products.<id>.name`), тексты RU/EN в `data/locales/`, не в `Capita.Core`. Полей `category`/`is_tradable` нет: тик их не использует — добавим, когда появятся UI-группировка и торговля (Фаза 1/2). Полный каталог товаров — `05-goods.md`.
 
 Уровни (tiers) задают цепочки:
 

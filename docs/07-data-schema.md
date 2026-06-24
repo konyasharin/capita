@@ -13,7 +13,7 @@
 
 ---
 
-## 1. Товар — `data/goods/<id>.json`
+## 1. Товар — `data/products/<id>.json`
 
 ```json
 {
@@ -28,7 +28,7 @@
 
 | поле | тип | значение / правила |
 |---|---|---|
-| `id` | string | `snake_case`, уникально, = имя файла и основа ключа `goods.<id>.name` |
+| `id` | string | `snake_case`, уникально, = имя файла и основа ключа `products.<id>.name` |
 | `tier` | enum | `raw` \| `intermediate` \| `final` \| `service`. Тег структуры (где в цепочке), **не** правило «кто покупает» |
 | `start_price` | number | якорь стартовой цены в локальной валюте. **Не фикс** — в игре цена плывёт. Правило: цена выхода > суммы стоимости входов (добавленная стоимость) |
 | `household_demand_weight` | number ≥0 | базовое предпочтение населения (относительный вес в корзине). `0` = напрямую не покупают (сырьё/капитал). Еда ~0.9, услуги ~0.6, сталь ~0.02 |
@@ -152,11 +152,11 @@ data/scenarios/2015/
 Плоские словари `ключ → текст`. Ключ по конвенции: `<тип>.<id>.name` (и `.desc` при необходимости).
 
 ```jsonc
-// data/locales/goods.en.json        // data/locales/goods.ru.json
-{ "goods.steel.name": "Steel" }      { "goods.steel.name": "Сталь" }
+// data/locales/products.en.json        // data/locales/products.ru.json
+{ "products.steel.name": "Steel" }      { "products.steel.name": "Сталь" }
 ```
 
-Языки: `en` (источник истины), `ru`. При добавлении сущности добавь ключ во **все** языковые файлы её namespace (`goods`, `buildings`, `regions`).
+Языки: `en` (источник истины), `ru`. При добавлении сущности добавь ключ во **все** языковые файлы её namespace (`products`, `buildings`, `regions`).
 
 ---
 
@@ -165,7 +165,7 @@ data/scenarios/2015/
 - [ ] Валидный JSON, имя файла = `id`.
 - [ ] Нет поля `name` (только переводы).
 - [ ] Только поля из схемы — ничего лишнего.
-- [ ] Товар: добавлен в `05-goods.md`; переводы в `goods.{en,ru}.json`.
+- [ ] Товар: добавлен в `05-goods.md`; переводы в `products.{en,ru}.json`.
 - [ ] Постройка: все `inputs`/`outputs` ссылаются на существующие товары; маржа > 0; переводы.
 - [ ] Регион (определение): только география (`id`/`federal_district`/`area_km2`/`crop_suitability`); состояние НЕ здесь; перевод имени.
 - [ ] Сценарий: состояние по регионам (`country`/`population`/`labor_force`/`deposits`/`buildings`); `deposits` ⊆ минералов; зерно/хлопок только в `crop_suitability` региона.

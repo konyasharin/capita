@@ -1,0 +1,16 @@
+{
+  "products.iron_ore.name": "Железная руда",
+  "products.coal.name": "Уголь",
+  "products.oil.name": "Нефть",
+  "products.grain.name": "Зерно",
+  "products.cotton.name": "Хлопок",
+  "products.electricity.name": "Электричество",
+  "products.steel.name": "Сталь",
+  "products.plastics.name": "Пластик",
+  "products.fabric.name": "Ткань",
+  "products.food.name": "Еда",
+  "products.clothes.name": "Одежда",
+  "products.automobiles.name": "Автомобили",
+  "products.machines.name": "Машины",
+  "products.services.name": "Услуги"
+}

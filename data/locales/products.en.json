@@ -1,0 +1,16 @@
+{
+  "products.iron_ore.name": "Iron Ore",
+  "products.coal.name": "Coal",
+  "products.oil.name": "Oil",
+  "products.grain.name": "Grain",
+  "products.cotton.name": "Cotton",
+  "products.electricity.name": "Electricity",
+  "products.steel.name": "Steel",
+  "products.plastics.name": "Plastics",
+  "products.fabric.name": "Fabric",
+  "products.food.name": "Food",
+  "products.clothes.name": "Clothes",
+  "products.automobiles.name": "Automobiles",
+  "products.machines.name": "Machines",
+  "products.services.name": "Services"
+}

@@ -41,7 +41,7 @@
 └───────────────▲────────────────────────────────┘
                 │ грузит
 ┌───────────────┴────────────────────────────────┐
-│  Data (JSON): goods, buildings, tech, countries │
+│  Data (JSON): products, buildings, tech, countries │
 └─────────────────────────────────────────────────┘
 ```
 
@@ -68,11 +68,11 @@ capita/                          # корень: Godot-проект + git + ре
 ├─ scenes/                       # сцены Godot (.tscn) — появятся в фазе 1
 ├─ scripts/                      # C#-скрипты нод (ТОЛЬКО вид + ввод)
 ├─ data/                         # JSON-данные (товары, постройки, техи, страны)
-│  ├─ goods/  buildings/  tech/  countries/  locales/
+│  ├─ products/  buildings/  tech/  countries/  locales/
 ├─ docs/                         # эти документы
 └─ src/
    ├─ Capita.Core/               # ★ чистый C#, ядро симуляции (нет ссылок на Godot)
-   │  ├─ Model/                  # World, Region, Building, Market, Good, Government, CentralBank…
+   │  ├─ Model/                  # World, Region, Building, Market, Product, Government, CentralBank…
    │  ├─ Systems/                # ProductionSystem, MarketSystem, MonetarySystem, TechSystem…
    │  ├─ Data/                   # загрузчики JSON + definitions
    │  ├─ Commands/               # команды игрока (паттерн Command) для детерминизма/реплея
@@ -111,7 +111,7 @@ capita/                          # корень: Godot-проект + git + ре
 - балансировать без перекомпиляции,
 - моддинг в будущем.
 
-Схемы данных (goods/building/tech/country) задокументировать отдельным файлом, когда устаканятся — чтобы ИИ-генерация данных шла по чёткой схеме.
+Схемы данных (products/building/tech/country) задокументировать отдельным файлом, когда устаканятся — чтобы ИИ-генерация данных шла по чёткой схеме.
 
 ---
 

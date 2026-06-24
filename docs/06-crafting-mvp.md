@@ -3,9 +3,9 @@
 Производственные цепочки для MVP-набора (13 товаров + `services`). Иконки — из [game-icons.net](https://game-icons.net) (единый стиль, CC BY 3.0).
 
 **Три набора** (один источник, разная отделка):
-- [`assets/icons/goods/`](../assets/icons/goods) — **для игры**: SVG, `currentColor`, прозрачный фон → перекрашиваются в Godot через `modulate`.
-- [`assets/icons/goods/preview/`](../assets/icons/goods/preview) — SVG-плашки: белый глиф на цветном фоне (цвет = tier).
-- [`assets/icons/goods/png/`](../assets/icons/goods/png) — **PNG тех же плашек (48px), их показываем ниже**. Картинки вставлены markdown-синтаксисом `![]()` — его VS Code-превью рисует (сырой `<img>` с относительным путём оно не грузит).
+- [`assets/icons/products/`](../assets/icons/products) — **для игры**: SVG, `currentColor`, прозрачный фон → перекрашиваются в Godot через `modulate`.
+- [`assets/icons/products/preview/`](../assets/icons/products/preview) — SVG-плашки: белый глиф на цветном фоне (цвет = tier).
+- [`assets/icons/products/png/`](../assets/icons/products/png) — **PNG тех же плашек (48px), их показываем ниже**. Картинки вставлены markdown-синтаксисом `![]()` — его VS Code-превью рисует (сырой `<img>` с относительным путём оно не грузит).
 
 > Цепочки здесь **упрощены до MVP-товаров**: входы, которых нет в MVP (`processors`, `engines`, `fertilizer`…), опущены. Полные цепочки — в [`05-goods.md`](./05-goods.md).
 
@@ -17,47 +17,47 @@
 
 | иконка | id | RU / EN | tier |
 |:---:|---|---|---|
-| ![](../assets/icons/goods/png/iron_ore.png) | `iron_ore` | Железная руда / Iron Ore | raw |
-| ![](../assets/icons/goods/png/coal.png) | `coal` | Уголь / Coal | raw |
-| ![](../assets/icons/goods/png/oil.png) | `oil` | Нефть / Oil | raw |
-| ![](../assets/icons/goods/png/grain.png) | `grain` | Зерно / Grain | raw |
-| ![](../assets/icons/goods/png/cotton.png) | `cotton` | Хлопок / Cotton | raw |
-| ![](../assets/icons/goods/png/electricity.png) | `electricity` | Электричество / Electricity | intermediate |
-| ![](../assets/icons/goods/png/steel.png) | `steel` | Сталь / Steel | intermediate |
-| ![](../assets/icons/goods/png/plastics.png) | `plastics` | Пластик / Plastics | intermediate |
-| ![](../assets/icons/goods/png/fabric.png) | `fabric` | Ткань / Fabric | intermediate |
-| ![](../assets/icons/goods/png/food.png) | `food` | Еда / Food | final |
-| ![](../assets/icons/goods/png/clothes.png) | `clothes` | Одежда / Clothes | final |
-| ![](../assets/icons/goods/png/automobiles.png) | `automobiles` | Автомобили / Automobiles | final |
-| ![](../assets/icons/goods/png/machines.png) | `machines` | Машины / Machines | final |
-| ![](../assets/icons/goods/png/services.png) | `services` | Услуги / Services | service |
+| ![](../assets/icons/products/png/iron_ore.png) | `iron_ore` | Железная руда / Iron Ore | raw |
+| ![](../assets/icons/products/png/coal.png) | `coal` | Уголь / Coal | raw |
+| ![](../assets/icons/products/png/oil.png) | `oil` | Нефть / Oil | raw |
+| ![](../assets/icons/products/png/grain.png) | `grain` | Зерно / Grain | raw |
+| ![](../assets/icons/products/png/cotton.png) | `cotton` | Хлопок / Cotton | raw |
+| ![](../assets/icons/products/png/electricity.png) | `electricity` | Электричество / Electricity | intermediate |
+| ![](../assets/icons/products/png/steel.png) | `steel` | Сталь / Steel | intermediate |
+| ![](../assets/icons/products/png/plastics.png) | `plastics` | Пластик / Plastics | intermediate |
+| ![](../assets/icons/products/png/fabric.png) | `fabric` | Ткань / Fabric | intermediate |
+| ![](../assets/icons/products/png/food.png) | `food` | Еда / Food | final |
+| ![](../assets/icons/products/png/clothes.png) | `clothes` | Одежда / Clothes | final |
+| ![](../assets/icons/products/png/automobiles.png) | `automobiles` | Автомобили / Automobiles | final |
+| ![](../assets/icons/products/png/machines.png) | `machines` | Машины / Machines | final |
+| ![](../assets/icons/products/png/services.png) | `services` | Услуги / Services | service |
 
 ---
 
 ## Схемы цепочек
 
 ### ⚡ Энергетика
-![](../assets/icons/goods/png/coal.png) Уголь&nbsp; **+** &nbsp;![](../assets/icons/goods/png/oil.png) Нефть&nbsp; **➜** &nbsp;![](../assets/icons/goods/png/electricity.png) **Электричество**
+![](../assets/icons/products/png/coal.png) Уголь&nbsp; **+** &nbsp;![](../assets/icons/products/png/oil.png) Нефть&nbsp; **➜** &nbsp;![](../assets/icons/products/png/electricity.png) **Электричество**
 
 ### 🏭 Металлургия
-![](../assets/icons/goods/png/iron_ore.png) Руда&nbsp; **+** &nbsp;![](../assets/icons/goods/png/coal.png) Уголь&nbsp; **+** &nbsp;![](../assets/icons/goods/png/electricity.png) Энергия&nbsp; **➜** &nbsp;![](../assets/icons/goods/png/steel.png) **Сталь**
+![](../assets/icons/products/png/iron_ore.png) Руда&nbsp; **+** &nbsp;![](../assets/icons/products/png/coal.png) Уголь&nbsp; **+** &nbsp;![](../assets/icons/products/png/electricity.png) Энергия&nbsp; **➜** &nbsp;![](../assets/icons/products/png/steel.png) **Сталь**
 
 ### 🛢️ Нефтехимия
-![](../assets/icons/goods/png/oil.png) Нефть&nbsp; **➜** &nbsp;![](../assets/icons/goods/png/plastics.png) **Пластик**
+![](../assets/icons/products/png/oil.png) Нефть&nbsp; **➜** &nbsp;![](../assets/icons/products/png/plastics.png) **Пластик**
 
 ### 👕 Текстиль
-![](../assets/icons/goods/png/cotton.png) Хлопок&nbsp; **➜** &nbsp;![](../assets/icons/goods/png/fabric.png) Ткань&nbsp; **➜** &nbsp;![](../assets/icons/goods/png/clothes.png) **Одежда**
+![](../assets/icons/products/png/cotton.png) Хлопок&nbsp; **➜** &nbsp;![](../assets/icons/products/png/fabric.png) Ткань&nbsp; **➜** &nbsp;![](../assets/icons/products/png/clothes.png) **Одежда**
 
 ### 🍞 Продовольствие
-![](../assets/icons/goods/png/grain.png) Зерно&nbsp; **➜** &nbsp;![](../assets/icons/goods/png/food.png) **Еда**
+![](../assets/icons/products/png/grain.png) Зерно&nbsp; **➜** &nbsp;![](../assets/icons/products/png/food.png) **Еда**
 
 ### 🚗 Конечная сборка
-![](../assets/icons/goods/png/steel.png) Сталь&nbsp; **+** &nbsp;![](../assets/icons/goods/png/plastics.png) Пластик&nbsp; **+** &nbsp;![](../assets/icons/goods/png/electricity.png) Энергия&nbsp; **➜** &nbsp;![](../assets/icons/goods/png/automobiles.png) **Автомобили**
+![](../assets/icons/products/png/steel.png) Сталь&nbsp; **+** &nbsp;![](../assets/icons/products/png/plastics.png) Пластик&nbsp; **+** &nbsp;![](../assets/icons/products/png/electricity.png) Энергия&nbsp; **➜** &nbsp;![](../assets/icons/products/png/automobiles.png) **Автомобили**
 
-![](../assets/icons/goods/png/steel.png) Сталь&nbsp; **+** &nbsp;![](../assets/icons/goods/png/electricity.png) Энергия&nbsp; **➜** &nbsp;![](../assets/icons/goods/png/machines.png) **Машины**
+![](../assets/icons/products/png/steel.png) Сталь&nbsp; **+** &nbsp;![](../assets/icons/products/png/electricity.png) Энергия&nbsp; **➜** &nbsp;![](../assets/icons/products/png/machines.png) **Машины**
 
 ### 🤝 Услуги
-![](../assets/icons/goods/png/services.png) труд&nbsp; **➜** &nbsp;![](../assets/icons/goods/png/services.png) **Услуги**
+![](../assets/icons/products/png/services.png) труд&nbsp; **➜** &nbsp;![](../assets/icons/products/png/services.png) **Услуги**
 
 (услуги производятся в основном из труда, без материальных входов; `storable: false`)
 
