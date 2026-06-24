@@ -1,0 +1,19 @@
+{
+  "id": "novosibirsk-oblast",
+  "population": 2746822,
+  "labor_force": 1373411,
+  "deposits": [
+    "coal"
+  ],
+  "buildings": {
+    "services_office": 61,
+    "food_plant": 18,
+    "power_plant": 17,
+    "machine_factory": 9,
+    "clothing_factory": 4,
+    "car_factory": 4,
+    "steel_mill": 15,
+    "coal_mine": 21,
+    "grain_farm": 25
+  }
+}

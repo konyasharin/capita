@@ -1,0 +1,21 @@
+{
+  "id": "kemerovo-oblast",
+  "population": 2724990,
+  "labor_force": 1362495,
+  "deposits": [
+    "coal",
+    "iron_ore"
+  ],
+  "buildings": {
+    "services_office": 63,
+    "food_plant": 19,
+    "power_plant": 17,
+    "machine_factory": 10,
+    "clothing_factory": 4,
+    "car_factory": 5,
+    "steel_mill": 15,
+    "coal_mine": 21,
+    "iron_mine": 17,
+    "grain_farm": 7
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "republic-of-crimea",
+  "federal_district": "КФО",
+  "area_km2": 26081,
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0.1
+  }
+}

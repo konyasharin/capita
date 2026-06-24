@@ -1,0 +1,9 @@
+{
+  "id": "primorsky-krai",
+  "federal_district": "ДВФО",
+  "area_km2": 164673,
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "id": "plastics_plant",
+  "inputs": { "oil": 5, "electricity": 3 },
+  "outputs": { "plastics": 6 },
+  "workers_per_unit": 50
+}

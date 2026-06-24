@@ -1,0 +1,9 @@
+{
+  "id": "kamchatka-krai",
+  "federal_district": "ДВФО",
+  "area_km2": 464275,
+  "crop_suitability": {
+    "grain": 0.1,
+    "cotton": 0
+  }
+}

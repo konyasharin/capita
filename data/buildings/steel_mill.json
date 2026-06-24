@@ -1,0 +1,6 @@
+{
+  "id": "steel_mill",
+  "inputs": { "iron_ore": 8, "coal": 3, "electricity": 4 },
+  "outputs": { "steel": 5 },
+  "workers_per_unit": 60
+}

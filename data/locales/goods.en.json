@@ -1,0 +1,16 @@
+{
+  "goods.iron_ore.name": "Iron Ore",
+  "goods.coal.name": "Coal",
+  "goods.oil.name": "Oil",
+  "goods.grain.name": "Grain",
+  "goods.cotton.name": "Cotton",
+  "goods.electricity.name": "Electricity",
+  "goods.steel.name": "Steel",
+  "goods.plastics.name": "Plastics",
+  "goods.fabric.name": "Fabric",
+  "goods.food.name": "Food",
+  "goods.clothes.name": "Clothes",
+  "goods.automobiles.name": "Automobiles",
+  "goods.machines.name": "Machines",
+  "goods.services.name": "Services"
+}

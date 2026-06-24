@@ -1,0 +1,6 @@
+{
+  "id": "services_office",
+  "inputs": { "electricity": 1 },
+  "outputs": { "services": 10 },
+  "workers_per_unit": 90
+}

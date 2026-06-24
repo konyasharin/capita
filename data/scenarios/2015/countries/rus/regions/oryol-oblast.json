@@ -1,0 +1,12 @@
+{
+  "id": "oryol-oblast",
+  "population": 765231,
+  "labor_force": 382616,
+  "deposits": [],
+  "buildings": {
+    "services_office": 24,
+    "food_plant": 7,
+    "power_plant": 6,
+    "grain_farm": 10
+  }
+}

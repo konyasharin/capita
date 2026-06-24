@@ -1,0 +1,18 @@
+{
+  "id": "kursk-oblast",
+  "population": 1117378,
+  "labor_force": 558689,
+  "deposits": [
+    "iron_ore"
+  ],
+  "buildings": {
+    "services_office": 26,
+    "food_plant": 8,
+    "power_plant": 7,
+    "machine_factory": 4,
+    "clothing_factory": 2,
+    "steel_mill": 6,
+    "iron_mine": 7,
+    "grain_farm": 11
+  }
+}

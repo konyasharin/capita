@@ -1,0 +1,9 @@
+{
+  "id": "kursk-oblast",
+  "federal_district": "ЦФО",
+  "area_km2": 29997,
+  "crop_suitability": {
+    "grain": 0.9,
+    "cotton": 0
+  }
+}

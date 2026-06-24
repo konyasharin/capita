@@ -1,0 +1,9 @@
+{
+  "id": "republic-of-north-ossetia-alania",
+  "federal_district": "СКФО",
+  "area_km2": 7987,
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0.1
+  }
+}

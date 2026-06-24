@@ -1,0 +1,13 @@
+{
+  "id": "republic-of-ingushetia",
+  "population": 463893,
+  "labor_force": 231947,
+  "deposits": [],
+  "buildings": {
+    "services_office": 17,
+    "food_plant": 5,
+    "power_plant": 5,
+    "grain_farm": 2,
+    "textile_mill": 1
+  }
+}

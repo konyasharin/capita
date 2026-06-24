@@ -1,0 +1,9 @@
+{
+  "id": "novosibirsk-oblast",
+  "federal_district": "СФО",
+  "area_km2": 177756,
+  "crop_suitability": {
+    "grain": 0.9,
+    "cotton": 0
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "id": "automobiles",
+  "tier": "final",
+  "start_price": 300,
+  "household_demand_weight": 0.20,
+  "storable": true,
+  "depletable": false
+}

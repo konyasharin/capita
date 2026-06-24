@@ -1,0 +1,14 @@
+{
+  "id": "arkhangelsk-oblast",
+  "population": 1130240,
+  "labor_force": 565120,
+  "deposits": [],
+  "buildings": {
+    "services_office": 41,
+    "food_plant": 12,
+    "power_plant": 11,
+    "machine_factory": 6,
+    "clothing_factory": 3,
+    "grain_farm": 2
+  }
+}

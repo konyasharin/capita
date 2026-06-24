@@ -1,0 +1,9 @@
+{
+  "id": "karachay-cherkess-republic",
+  "federal_district": "СКФО",
+  "area_km2": 14277,
+  "crop_suitability": {
+    "grain": 0.9,
+    "cotton": 0.1
+  }
+}

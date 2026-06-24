@@ -1,0 +1,9 @@
+{
+  "id": "irkutsk-oblast",
+  "federal_district": "СФО",
+  "area_km2": 774846,
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0
+  }
+}

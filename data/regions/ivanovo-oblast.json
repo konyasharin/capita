@@ -1,0 +1,9 @@
+{
+  "id": "ivanovo-oblast",
+  "federal_district": "ЦФО",
+  "area_km2": 21437,
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0
+  }
+}

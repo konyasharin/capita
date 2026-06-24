@@ -1,0 +1,18 @@
+{
+  "id": "tyumen-oblast",
+  "population": 1429202,
+  "labor_force": 714601,
+  "deposits": [
+    "oil"
+  ],
+  "buildings": {
+    "services_office": 37,
+    "food_plant": 11,
+    "power_plant": 10,
+    "machine_factory": 6,
+    "clothing_factory": 3,
+    "plastics_plant": 7,
+    "oil_well": 22,
+    "grain_farm": 4
+  }
+}

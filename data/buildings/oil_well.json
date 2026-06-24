@@ -1,0 +1,6 @@
+{
+  "id": "oil_well",
+  "inputs": { "electricity": 3 },
+  "outputs": { "oil": 8 },
+  "workers_per_unit": 60
+}

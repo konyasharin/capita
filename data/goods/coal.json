@@ -1,0 +1,8 @@
+{
+  "id": "coal",
+  "tier": "raw",
+  "start_price": 6,
+  "household_demand_weight": 0.02,
+  "storable": true,
+  "depletable": true
+}

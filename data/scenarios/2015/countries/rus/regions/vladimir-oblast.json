@@ -1,0 +1,14 @@
+{
+  "id": "vladimir-oblast",
+  "population": 1405613,
+  "labor_force": 702807,
+  "deposits": [],
+  "buildings": {
+    "services_office": 48,
+    "food_plant": 14,
+    "power_plant": 13,
+    "machine_factory": 7,
+    "clothing_factory": 3,
+    "grain_farm": 5
+  }
+}

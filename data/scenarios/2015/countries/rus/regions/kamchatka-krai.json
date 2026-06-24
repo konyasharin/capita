@@ -1,0 +1,12 @@
+{
+  "id": "kamchatka-krai",
+  "population": 317269,
+  "labor_force": 158635,
+  "deposits": [],
+  "buildings": {
+    "services_office": 13,
+    "food_plant": 4,
+    "power_plant": 3,
+    "grain_farm": 1
+  }
+}

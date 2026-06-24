@@ -1,0 +1,18 @@
+{
+  "id": "republic-of-buryatia",
+  "population": 978495,
+  "labor_force": 489248,
+  "deposits": [
+    "coal"
+  ],
+  "buildings": {
+    "services_office": 26,
+    "food_plant": 8,
+    "power_plant": 7,
+    "machine_factory": 4,
+    "clothing_factory": 2,
+    "steel_mill": 6,
+    "coal_mine": 9,
+    "grain_farm": 3
+  }
+}

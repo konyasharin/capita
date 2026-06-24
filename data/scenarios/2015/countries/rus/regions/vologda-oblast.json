@@ -1,0 +1,14 @@
+{
+  "id": "vologda-oblast",
+  "population": 1191010,
+  "labor_force": 595505,
+  "deposits": [],
+  "buildings": {
+    "services_office": 41,
+    "food_plant": 12,
+    "power_plant": 11,
+    "machine_factory": 6,
+    "clothing_factory": 3,
+    "grain_farm": 5
+  }
+}

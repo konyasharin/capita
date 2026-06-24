@@ -1,0 +1,9 @@
+{
+  "id": "magadan-oblast",
+  "federal_district": "ДВФО",
+  "area_km2": 462464,
+  "crop_suitability": {
+    "grain": 0.1,
+    "cotton": 0
+  }
+}

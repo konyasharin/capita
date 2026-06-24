@@ -1,0 +1,16 @@
+{
+  "buildings.iron_mine.name": "Железный рудник",
+  "buildings.coal_mine.name": "Угольная шахта",
+  "buildings.oil_well.name": "Нефтяная скважина",
+  "buildings.grain_farm.name": "Зерновая ферма",
+  "buildings.cotton_farm.name": "Хлопковая ферма",
+  "buildings.power_plant.name": "Электростанция",
+  "buildings.steel_mill.name": "Сталелитейный завод",
+  "buildings.plastics_plant.name": "Завод пластмасс",
+  "buildings.textile_mill.name": "Текстильная фабрика",
+  "buildings.food_plant.name": "Пищевой комбинат",
+  "buildings.clothing_factory.name": "Швейная фабрика",
+  "buildings.car_factory.name": "Автомобильный завод",
+  "buildings.machine_factory.name": "Машиностроительный завод",
+  "buildings.services_office.name": "Сервисный центр"
+}

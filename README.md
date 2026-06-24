@@ -11,6 +11,9 @@
 - [`02-architecture.md`](./docs/02-architecture.md) — движок, структура кода, тик симуляции, сейвы
 - [`03-roadmap.md`](./docs/03-roadmap.md) — MVP и вехи по шагам
 - [`04-data-sourcing.md`](./docs/04-data-sourcing.md) — реальные экономические данные
+- [`05-goods.md`](./docs/05-goods.md) — **каталог товаров (134 шт.)**: цепочки производства, схема, MVP-подмножество
+- [`06-crafting-mvp.md`](./docs/06-crafting-mvp.md) — **схемы крафта MVP с иконками** (game-icons.net, единый стиль)
+- [`07-data-schema.md`](./docs/07-data-schema.md) — **гайд по схемам данных** для генерации (товары/постройки/регионы/локали)
 
 ## Ключевые решения
 

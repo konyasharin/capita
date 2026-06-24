@@ -1,0 +1,13 @@
+{
+  "id": "karachay-cherkess-republic",
+  "population": 469029,
+  "labor_force": 234515,
+  "deposits": [],
+  "buildings": {
+    "services_office": 14,
+    "food_plant": 4,
+    "power_plant": 4,
+    "grain_farm": 6,
+    "textile_mill": 1
+  }
+}

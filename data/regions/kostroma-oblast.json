@@ -1,0 +1,9 @@
+{
+  "id": "kostroma-oblast",
+  "federal_district": "ЦФО",
+  "area_km2": 60211,
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0
+  }
+}

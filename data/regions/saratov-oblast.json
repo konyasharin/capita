@@ -1,0 +1,9 @@
+{
+  "id": "saratov-oblast",
+  "federal_district": "ПФО",
+  "area_km2": 101240,
+  "crop_suitability": {
+    "grain": 0.9,
+    "cotton": 0
+  }
+}

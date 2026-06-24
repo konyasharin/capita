@@ -1,0 +1,9 @@
+{
+  "id": "republic-of-komi",
+  "federal_district": "СЗФО",
+  "area_km2": 416774,
+  "crop_suitability": {
+    "grain": 0.1,
+    "cotton": 0
+  }
+}

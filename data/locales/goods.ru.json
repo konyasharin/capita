@@ -1,0 +1,16 @@
+{
+  "goods.iron_ore.name": "Железная руда",
+  "goods.coal.name": "Уголь",
+  "goods.oil.name": "Нефть",
+  "goods.grain.name": "Зерно",
+  "goods.cotton.name": "Хлопок",
+  "goods.electricity.name": "Электричество",
+  "goods.steel.name": "Сталь",
+  "goods.plastics.name": "Пластик",
+  "goods.fabric.name": "Ткань",
+  "goods.food.name": "Еда",
+  "goods.clothes.name": "Одежда",
+  "goods.automobiles.name": "Автомобили",
+  "goods.machines.name": "Машины",
+  "goods.services.name": "Услуги"
+}

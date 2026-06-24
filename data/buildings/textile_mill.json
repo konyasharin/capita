@@ -1,0 +1,6 @@
+{
+  "id": "textile_mill",
+  "inputs": { "cotton": 5, "electricity": 2 },
+  "outputs": { "fabric": 6 },
+  "workers_per_unit": 70
+}

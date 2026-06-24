@@ -1,0 +1,9 @@
+{
+  "id": "kaliningrad-oblast",
+  "federal_district": "СЗФО",
+  "area_km2": 15125,
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0
+  }
+}

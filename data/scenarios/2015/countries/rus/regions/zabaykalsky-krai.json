@@ -1,0 +1,18 @@
+{
+  "id": "zabaykalsky-krai",
+  "population": 1087452,
+  "labor_force": 543726,
+  "deposits": [
+    "coal"
+  ],
+  "buildings": {
+    "services_office": 29,
+    "food_plant": 9,
+    "power_plant": 8,
+    "machine_factory": 4,
+    "clothing_factory": 2,
+    "steel_mill": 7,
+    "coal_mine": 10,
+    "grain_farm": 3
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "tambov-oblast",
+  "population": 1062421,
+  "labor_force": 531211,
+  "deposits": [],
+  "buildings": {
+    "services_office": 30,
+    "food_plant": 9,
+    "power_plant": 8,
+    "machine_factory": 5,
+    "clothing_factory": 2,
+    "grain_farm": 12
+  }
+}

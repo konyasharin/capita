@@ -1,0 +1,16 @@
+{
+  "buildings.iron_mine.name": "Iron Mine",
+  "buildings.coal_mine.name": "Coal Mine",
+  "buildings.oil_well.name": "Oil Well",
+  "buildings.grain_farm.name": "Grain Farm",
+  "buildings.cotton_farm.name": "Cotton Farm",
+  "buildings.power_plant.name": "Power Plant",
+  "buildings.steel_mill.name": "Steel Mill",
+  "buildings.plastics_plant.name": "Plastics Plant",
+  "buildings.textile_mill.name": "Textile Mill",
+  "buildings.food_plant.name": "Food Plant",
+  "buildings.clothing_factory.name": "Clothing Factory",
+  "buildings.car_factory.name": "Car Factory",
+  "buildings.machine_factory.name": "Machine Factory",
+  "buildings.services_office.name": "Service Center"
+}

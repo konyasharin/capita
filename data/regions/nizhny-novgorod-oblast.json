@@ -1,0 +1,9 @@
+{
+  "id": "nizhny-novgorod-oblast",
+  "federal_district": "ПФО",
+  "area_km2": 76624,
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0
+  }
+}

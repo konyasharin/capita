@@ -1,0 +1,9 @@
+{
+  "id": "sverdlovsk-oblast",
+  "federal_district": "УФО",
+  "area_km2": 194307,
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0
+  }
+}

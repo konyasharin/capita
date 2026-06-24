@@ -1,0 +1,9 @@
+{
+  "id": "chukotka-autonomous-okrug",
+  "federal_district": "ДВФО",
+  "area_km2": 721481,
+  "crop_suitability": {
+    "grain": 0.1,
+    "cotton": 0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "bryansk-oblast",
+  "population": 1232940,
+  "labor_force": 616470,
+  "deposits": [],
+  "buildings": {
+    "services_office": 42,
+    "food_plant": 13,
+    "power_plant": 11,
+    "machine_factory": 7,
+    "clothing_factory": 3,
+    "grain_farm": 5
+  }
+}

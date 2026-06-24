@@ -1,0 +1,9 @@
+{
+  "id": "arkhangelsk-oblast",
+  "federal_district": "СЗФО",
+  "area_km2": 410112,
+  "crop_suitability": {
+    "grain": 0.1,
+    "cotton": 0
+  }
+}

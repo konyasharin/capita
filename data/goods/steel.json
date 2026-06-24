@@ -1,0 +1,8 @@
+{
+  "id": "steel",
+  "tier": "intermediate",
+  "start_price": 40,
+  "household_demand_weight": 0.02,
+  "storable": true,
+  "depletable": false
+}

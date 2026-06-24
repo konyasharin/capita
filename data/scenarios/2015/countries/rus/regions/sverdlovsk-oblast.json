@@ -1,0 +1,19 @@
+{
+  "id": "sverdlovsk-oblast",
+  "population": 4327472,
+  "labor_force": 2163736,
+  "deposits": [
+    "iron_ore"
+  ],
+  "buildings": {
+    "services_office": 114,
+    "food_plant": 34,
+    "power_plant": 31,
+    "machine_factory": 18,
+    "clothing_factory": 8,
+    "car_factory": 8,
+    "steel_mill": 27,
+    "iron_mine": 31,
+    "grain_farm": 13
+  }
+}

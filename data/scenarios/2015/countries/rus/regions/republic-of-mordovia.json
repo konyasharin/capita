@@ -1,0 +1,14 @@
+{
+  "id": "republic-of-mordovia",
+  "population": 808541,
+  "labor_force": 404271,
+  "deposits": [],
+  "buildings": {
+    "services_office": 23,
+    "food_plant": 7,
+    "power_plant": 6,
+    "machine_factory": 4,
+    "clothing_factory": 2,
+    "grain_farm": 9
+  }
+}

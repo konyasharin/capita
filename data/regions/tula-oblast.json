@@ -1,0 +1,9 @@
+{
+  "id": "tula-oblast",
+  "federal_district": "ЦФО",
+  "area_km2": 25679,
+  "crop_suitability": {
+    "grain": 0.9,
+    "cotton": 0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "yaroslavl-oblast",
+  "population": 1271766,
+  "labor_force": 635883,
+  "deposits": [],
+  "buildings": {
+    "services_office": 43,
+    "food_plant": 13,
+    "power_plant": 12,
+    "machine_factory": 7,
+    "clothing_factory": 3,
+    "grain_farm": 5
+  }
+}

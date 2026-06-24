@@ -1,0 +1,15 @@
+{
+  "id": "tula-oblast",
+  "population": 1513570,
+  "labor_force": 756785,
+  "deposits": [],
+  "buildings": {
+    "services_office": 41,
+    "food_plant": 12,
+    "power_plant": 11,
+    "machine_factory": 6,
+    "clothing_factory": 3,
+    "car_factory": 3,
+    "grain_farm": 17
+  }
+}

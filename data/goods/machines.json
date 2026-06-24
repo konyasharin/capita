@@ -1,0 +1,8 @@
+{
+  "id": "machines",
+  "tier": "final",
+  "start_price": 250,
+  "household_demand_weight": 0,
+  "storable": true,
+  "depletable": false
+}

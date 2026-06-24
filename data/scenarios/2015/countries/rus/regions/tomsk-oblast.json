@@ -1,0 +1,18 @@
+{
+  "id": "tomsk-oblast",
+  "population": 1074453,
+  "labor_force": 537227,
+  "deposits": [
+    "oil"
+  ],
+  "buildings": {
+    "services_office": 28,
+    "food_plant": 8,
+    "power_plant": 8,
+    "machine_factory": 4,
+    "clothing_factory": 2,
+    "plastics_plant": 5,
+    "oil_well": 17,
+    "grain_farm": 3
+  }
+}

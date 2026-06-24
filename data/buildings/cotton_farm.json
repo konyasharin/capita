@@ -1,0 +1,6 @@
+{
+  "id": "cotton_farm",
+  "inputs": { "electricity": 1 },
+  "outputs": { "cotton": 10 },
+  "workers_per_unit": 100
+}

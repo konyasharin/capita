@@ -1,0 +1,8 @@
+{
+  "id": "oil",
+  "tier": "raw",
+  "start_price": 15,
+  "household_demand_weight": 0,
+  "storable": true,
+  "depletable": true
+}

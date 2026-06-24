@@ -1,0 +1,6 @@
+{
+  "id": "clothing_factory",
+  "inputs": { "fabric": 4, "electricity": 2 },
+  "outputs": { "clothes": 5 },
+  "workers_per_unit": 80
+}

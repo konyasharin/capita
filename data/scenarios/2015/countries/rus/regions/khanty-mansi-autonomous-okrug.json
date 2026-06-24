@@ -1,0 +1,19 @@
+{
+  "id": "khanty-mansi-autonomous-okrug",
+  "population": 1612076,
+  "labor_force": 806038,
+  "deposits": [
+    "oil"
+  ],
+  "buildings": {
+    "services_office": 42,
+    "food_plant": 13,
+    "power_plant": 11,
+    "machine_factory": 6,
+    "clothing_factory": 3,
+    "car_factory": 3,
+    "plastics_plant": 8,
+    "oil_well": 25,
+    "grain_farm": 2
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "leningrad-oblast",
+  "federal_district": "СЗФО",
+  "area_km2": 83908,
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0
+  }
+}

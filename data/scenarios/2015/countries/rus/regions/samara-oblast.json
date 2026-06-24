@@ -1,0 +1,19 @@
+{
+  "id": "samara-oblast",
+  "population": 3212676,
+  "labor_force": 1606338,
+  "deposits": [
+    "oil"
+  ],
+  "buildings": {
+    "services_office": 71,
+    "food_plant": 21,
+    "power_plant": 19,
+    "machine_factory": 11,
+    "clothing_factory": 5,
+    "car_factory": 5,
+    "plastics_plant": 13,
+    "oil_well": 42,
+    "grain_farm": 29
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "murmansk-oblast",
+  "federal_district": "СЗФО",
+  "area_km2": 144902,
+  "crop_suitability": {
+    "grain": 0.1,
+    "cotton": 0
+  }
+}

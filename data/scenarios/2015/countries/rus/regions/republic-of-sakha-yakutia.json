@@ -1,0 +1,21 @@
+{
+  "id": "republic-of-sakha-yakutia",
+  "population": 956896,
+  "labor_force": 478448,
+  "deposits": [
+    "oil",
+    "coal"
+  ],
+  "buildings": {
+    "services_office": 21,
+    "food_plant": 6,
+    "power_plant": 6,
+    "machine_factory": 3,
+    "clothing_factory": 1,
+    "steel_mill": 5,
+    "plastics_plant": 4,
+    "oil_well": 13,
+    "coal_mine": 7,
+    "grain_farm": 1
+  }
+}

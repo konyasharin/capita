@@ -1,0 +1,9 @@
+{
+  "id": "krasnodar-krai",
+  "federal_district": "ЮФО",
+  "area_km2": 75485,
+  "crop_suitability": {
+    "grain": 0.9,
+    "cotton": 0.1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "id": "services",
+  "tier": "service",
+  "start_price": 30,
+  "household_demand_weight": 0.60,
+  "storable": false,
+  "depletable": false
+}

@@ -1,0 +1,12 @@
+{
+  "id": "jewish-autonomous-oblast",
+  "population": 168368,
+  "labor_force": 84184,
+  "deposits": [],
+  "buildings": {
+    "services_office": 6,
+    "food_plant": 2,
+    "power_plant": 2,
+    "grain_farm": 1
+  }
+}

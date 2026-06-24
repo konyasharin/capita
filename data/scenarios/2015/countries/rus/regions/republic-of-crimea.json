@@ -1,0 +1,17 @@
+{
+  "id": "republic-of-crimea",
+  "population": 1895915,
+  "labor_force": 947958,
+  "deposits": [],
+  "buildings": {
+    "services_office": 59,
+    "food_plant": 18,
+    "power_plant": 16,
+    "machine_factory": 9,
+    "clothing_factory": 4,
+    "car_factory": 4,
+    "grain_farm": 7,
+    "cotton_farm": 1,
+    "textile_mill": 5
+  }
+}

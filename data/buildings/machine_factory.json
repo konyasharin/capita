@@ -1,0 +1,6 @@
+{
+  "id": "machine_factory",
+  "inputs": { "steel": 4, "electricity": 3 },
+  "outputs": { "machines": 1 },
+  "workers_per_unit": 70
+}

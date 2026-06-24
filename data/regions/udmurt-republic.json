@@ -1,0 +1,9 @@
+{
+  "id": "udmurt-republic",
+  "federal_district": "ПФО",
+  "area_km2": 42061,
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0
+  }
+}

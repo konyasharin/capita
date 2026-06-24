@@ -1,0 +1,15 @@
+{
+  "id": "leningrad-oblast",
+  "population": 1775540,
+  "labor_force": 887770,
+  "deposits": [],
+  "buildings": {
+    "services_office": 58,
+    "food_plant": 17,
+    "power_plant": 16,
+    "machine_factory": 9,
+    "clothing_factory": 4,
+    "car_factory": 4,
+    "grain_farm": 7
+  }
+}
