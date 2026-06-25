@@ -1,7 +1,5 @@
 {
   "id": "khanty-mansi-autonomous-okrug",
-  "federal_district": "УФО",
-  "area_km2": 534801,
   "crop_suitability": {
     "grain": 0.1,
     "cotton": 0

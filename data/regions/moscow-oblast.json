@@ -1,7 +1,5 @@
 {
   "id": "moscow-oblast",
-  "federal_district": "ЦФО",
-  "area_km2": 44329,
   "crop_suitability": {
     "grain": 0.25,
     "cotton": 0

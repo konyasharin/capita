@@ -33,16 +33,38 @@ public static class DataLoader
         return data;
     }
 
-    static string[] GetFilesByExtension(string folderPath, string extension)
+    static string[] GetFilesByExtension(string folder, string extension)
     {
-        return Directory.GetFiles(folderPath,$"*.{extension}");
+        return Directory.GetFiles(folder,$"*.{extension}");
     }
 
-    static Dictionary<string, T> MergingJsonFiles<T>(string folderPath) where T : IHasId
+    static string[] GetFolders(string path)
     {
-        var jsonFiles = GetFilesByExtension(folderPath, "json");
+        return Directory.GetDirectories(path);
+    }
 
-        return jsonFiles.Select(LoadJson<T>).ToDictionary(fileData => fileData.Id);
+    static Dictionary<string, T> MergingJsonFiles<T>(string[] folders) where T : IHasId
+    {
+        List<string> files = [];
+        foreach (string folder in folders)
+        {
+            files.AddRange(GetFilesByExtension(folder, "json"));
+        }
+
+        List<T> data = [];
+        data.AddRange(files.Select(LoadJson<T>));
+        
+        return data.ToDictionary(elem => elem.Id);
+    }
+    
+    static Dictionary<string, T> MergingJsonFiles<T>(string folder) where T : IHasId
+    {
+        var files = GetFilesByExtension(folder, "json");
+
+        List<T> data = [];
+        data.AddRange(files.Select(LoadJson<T>));
+        
+        return data.ToDictionary(elem => elem.Id);
     }
     
     public static Dictionary<string, Product> LoadProducts()
@@ -58,5 +80,30 @@ public static class DataLoader
     public static Dictionary<string, Region> LoadRegions()
     {
         return MergingJsonFiles<Region>($"{DataDir}/regions");
+    }
+
+    public static Dictionary<string, Scenario> LoadScenarios()
+    {
+        return MergingJsonFiles<Scenario>(GetFolders($"{DataDir}/scenarios"));
+    }
+
+    public static Dictionary<string, Country> LoadCountries(string scenarioId)
+    {
+        var countriesPath = $"{DataDir}/scenarios/{scenarioId}/countries";
+        var countries = new Dictionary<string, Country>();
+        
+        foreach (var countryPath in GetFolders(countriesPath))
+        {
+            var meta = LoadJson<Country>($"{countryPath}/country.json");
+            var regions = MergingJsonFiles<RegionState>($"{countryPath}/regions");
+            countries.Add(meta.Id, new Country{ Id = meta.Id, Regions = regions });
+        }
+        
+        return countries;
+    }
+
+    public static Config LoadConfig()
+    {
+        return LoadJson<Config>($"{DataDir}/config.json");
     }
 }

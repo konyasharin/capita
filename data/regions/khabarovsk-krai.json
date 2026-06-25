@@ -1,7 +1,5 @@
 {
   "id": "khabarovsk-krai",
-  "federal_district": "ДВФО",
-  "area_km2": 787633,
   "crop_suitability": {
     "grain": 0.25,
     "cotton": 0

@@ -1,7 +1,5 @@
 {
   "id": "yamalo-nenets-autonomous-okrug",
-  "federal_district": "УФО",
-  "area_km2": 769250,
   "crop_suitability": {
     "grain": 0.1,
     "cotton": 0

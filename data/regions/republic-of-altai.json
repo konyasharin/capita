@@ -1,7 +1,5 @@
 {
   "id": "republic-of-altai",
-  "federal_district": "СФО",
-  "area_km2": 92903,
   "crop_suitability": {
     "grain": 0.25,
     "cotton": 0

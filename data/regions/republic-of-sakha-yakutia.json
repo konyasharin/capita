@@ -1,7 +1,5 @@
 {
   "id": "republic-of-sakha-yakutia",
-  "federal_district": "ДВФО",
-  "area_km2": 3083523,
   "crop_suitability": {
     "grain": 0.1,
     "cotton": 0

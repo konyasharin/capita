@@ -1,13 +1,16 @@
 using Capita.Core.Data;
+using Capita.Core.Model;
 
-var products = DataLoader.LoadProducts();
-var buildings = DataLoader.LoadBuildings();
-var regions = DataLoader.LoadRegions();
-Console.WriteLine($"{products.Count} products, {buildings.Count} buildings, {regions.Count} regions");
+var world = new World(
+    DataLoader.LoadConfig(),
+    DataLoader.LoadBuildings(),
+    DataLoader.LoadProducts(),
+    DataLoader.LoadCountries("2015"),
+    DataLoader.LoadRegions(),
+    20150101
+);
 
-var steel = products["steel"];
-Console.WriteLine($"steel: price={steel.StartPrice} storable={steel.Storable} depletable={steel.Depletable}");
-var mill = buildings["steel_mill"];
-Console.WriteLine($"steel_mill: workers={mill.WorkersPerUnit} inputs=[{string.Join(", ", mill.Inputs.Select(kv => $"{kv.Key}x{kv.Value}"))}] outputs=[{string.Join(", ", mill.Outputs.Select(kv => $"{kv.Key}x{kv.Value}"))}]");
-var kuban = regions["krasnodar-krai"];
-Console.WriteLine($"krasnodar-krai: crop_suitability=[{string.Join(", ", kuban.CropSuitability.Select(kv => $"{kv.Key}={kv.Value}"))}]");
+Console.WriteLine($"World: {world.Regions.Count} regions, {world.Products.Count} products, {world.Buildings.Count} buildings, scale={world.CapacityScale}, tick={world.TickCount}");
+
+var m = world.Regions["moscow"];
+Console.WriteLine($"moscow: owner={m.CountryId} | def: grain_suit={m.Def.CropSuitability.GetValueOrDefault("grain")} | state: pop={m.State.Population:N0}, services_office={m.State.Buildings.GetValueOrDefault("services_office")}");

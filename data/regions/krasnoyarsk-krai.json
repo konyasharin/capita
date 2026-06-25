@@ -1,7 +1,5 @@
 {
   "id": "krasnoyarsk-krai",
-  "federal_district": "СФО",
-  "area_km2": 2366797,
   "crop_suitability": {
     "grain": 0.9,
     "cotton": 0

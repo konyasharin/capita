@@ -1,7 +1,5 @@
 {
   "id": "stavropol-krai",
-  "federal_district": "СКФО",
-  "area_km2": 66160,
   "crop_suitability": {
     "grain": 0.9,
     "cotton": 0.3

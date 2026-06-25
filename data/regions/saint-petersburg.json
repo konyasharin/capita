@@ -1,7 +1,5 @@
 {
   "id": "saint-petersburg",
-  "federal_district": "СЗФО",
-  "area_km2": 1403,
   "crop_suitability": {
     "grain": 0.25,
     "cotton": 0

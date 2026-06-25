@@ -1,7 +1,5 @@
 {
   "id": "ryazan-oblast",
-  "federal_district": "ЦФО",
-  "area_km2": 39605,
   "crop_suitability": {
     "grain": 0.9,
     "cotton": 0

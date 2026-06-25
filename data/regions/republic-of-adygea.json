@@ -1,7 +1,5 @@
 {
   "id": "republic-of-adygea",
-  "federal_district": "ЮФО",
-  "area_km2": 7792,
   "crop_suitability": {
     "grain": 0.9,
     "cotton": 0.1

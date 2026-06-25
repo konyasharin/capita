@@ -1,12 +1,5 @@
 {
   "id": "2015",
   "start_date": "2015-01-01",
-  "tick_unit": "day",
-  "rng_seed": 20150101,
-  "capacity_scale": 100,
-  "market_init": "start_price",
-  "starting_stock_days": 5,
-  "countries": [
-    "RUS"
-  ]
+  "starting_stock_days": 5
 }

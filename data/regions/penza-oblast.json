@@ -1,7 +1,5 @@
 {
   "id": "penza-oblast",
-  "federal_district": "ПФО",
-  "area_km2": 43352,
   "crop_suitability": {
     "grain": 0.9,
     "cotton": 0

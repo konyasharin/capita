@@ -1,7 +1,5 @@
 {
   "id": "nenets-autonomous-okrug",
-  "federal_district": "СЗФО",
-  "area_km2": 176810,
   "crop_suitability": {
     "grain": 0.1,
     "cotton": 0

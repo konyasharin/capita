@@ -1,7 +1,5 @@
 {
   "id": "republic-of-karelia",
-  "federal_district": "СЗФО",
-  "area_km2": 180520,
   "crop_suitability": {
     "grain": 0.1,
     "cotton": 0

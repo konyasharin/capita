@@ -1,7 +1,5 @@
 {
   "id": "tyumen-oblast",
-  "federal_district": "УФО",
-  "area_km2": 160122,
   "crop_suitability": {
     "grain": 0.25,
     "cotton": 0

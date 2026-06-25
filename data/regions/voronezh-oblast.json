@@ -1,7 +1,5 @@
 {
   "id": "voronezh-oblast",
-  "federal_district": "ЦФО",
-  "area_km2": 52216,
   "crop_suitability": {
     "grain": 0.9,
     "cotton": 0

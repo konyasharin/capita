@@ -1,7 +1,5 @@
 {
   "id": "volgograd-oblast",
-  "federal_district": "ЮФО",
-  "area_km2": 112877,
   "crop_suitability": {
     "grain": 0.9,
     "cotton": 0.3

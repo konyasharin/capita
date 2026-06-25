@@ -1,7 +1,5 @@
 {
   "id": "orenburg-oblast",
-  "federal_district": "ПФО",
-  "area_km2": 123702,
   "crop_suitability": {
     "grain": 0.9,
     "cotton": 0

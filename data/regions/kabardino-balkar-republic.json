@@ -1,7 +1,5 @@
 {
   "id": "kabardino-balkar-republic",
-  "federal_district": "СКФО",
-  "area_km2": 12470,
   "crop_suitability": {
     "grain": 0.9,
     "cotton": 0.1

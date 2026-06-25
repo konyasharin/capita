@@ -1,7 +1,5 @@
 {
   "id": "novgorod-oblast",
-  "federal_district": "СЗФО",
-  "area_km2": 54501,
   "crop_suitability": {
     "grain": 0.25,
     "cotton": 0

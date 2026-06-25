@@ -1,7 +1,5 @@
 {
   "id": "kurgan-oblast",
-  "federal_district": "УФО",
-  "area_km2": 71488,
   "crop_suitability": {
     "grain": 0.9,
     "cotton": 0

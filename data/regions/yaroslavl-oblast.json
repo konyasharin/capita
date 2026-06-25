@@ -1,7 +1,5 @@
 {
   "id": "yaroslavl-oblast",
-  "federal_district": "ЦФО",
-  "area_km2": 36177,
   "crop_suitability": {
     "grain": 0.25,
     "cotton": 0

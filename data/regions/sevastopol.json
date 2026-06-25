@@ -1,7 +1,5 @@
 {
   "id": "sevastopol",
-  "federal_district": "КФО",
-  "area_km2": 864,
   "crop_suitability": {
     "grain": 0.25,
     "cotton": 0

@@ -1,7 +1,5 @@
 {
   "id": "sakhalin-oblast",
-  "federal_district": "ДВФО",
-  "area_km2": 87101,
   "crop_suitability": {
     "grain": 0.25,
     "cotton": 0

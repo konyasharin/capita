@@ -1,7 +1,5 @@
 {
   "id": "chuvash-republic",
-  "federal_district": "ПФО",
-  "area_km2": 18343,
   "crop_suitability": {
     "grain": 0.9,
     "cotton": 0

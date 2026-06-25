@@ -1,7 +1,5 @@
 {
   "id": "republic-of-bashkortostan",
-  "federal_district": "ПФО",
-  "area_km2": 142947,
   "crop_suitability": {
     "grain": 0.9,
     "cotton": 0

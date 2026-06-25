@@ -1,7 +1,5 @@
 {
   "id": "amur-oblast",
-  "federal_district": "ДВФО",
-  "area_km2": 361908,
   "crop_suitability": {
     "grain": 0.25,
     "cotton": 0

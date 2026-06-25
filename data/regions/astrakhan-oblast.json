@@ -1,7 +1,5 @@
 {
   "id": "astrakhan-oblast",
-  "federal_district": "ЮФО",
-  "area_km2": 49024,
   "crop_suitability": {
     "grain": 0.25,
     "cotton": 0.3

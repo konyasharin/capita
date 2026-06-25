@@ -1,7 +1,5 @@
 {
   "id": "tver-oblast",
-  "federal_district": "ЦФО",
-  "area_km2": 84201,
   "crop_suitability": {
     "grain": 0.25,
     "cotton": 0
