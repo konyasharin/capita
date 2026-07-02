@@ -1,0 +1,23 @@
+{
+  "id": "republic-of-karelia",
+  "crop_suitability": {
+    "grain": 0.1,
+    "cotton": 0
+  },
+  "population": 632533,
+  "labor_force": 316267,
+  "deposits": [
+    "iron_ore"
+  ],
+  "buildings": {
+    "services_office": 20,
+    "food_plant": 6,
+    "power_plant": 5,
+    "steel_mill": 5,
+    "iron_mine": 5,
+    "grain_farm": 1
+  },
+  "control": {
+    "rus": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "khabarovsk-krai",
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0
+  },
+  "population": 1338305,
+  "labor_force": 669153,
+  "deposits": [],
+  "buildings": {
+    "services_office": 46,
+    "food_plant": 14,
+    "power_plant": 12,
+    "machine_factory": 7,
+    "clothing_factory": 3,
+    "grain_farm": 5
+  },
+  "control": {
+    "rus": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "nenets-autonomous-okrug",
+  "crop_suitability": {
+    "grain": 0.1,
+    "cotton": 0
+  },
+  "population": 43373,
+  "labor_force": 21687,
+  "deposits": [
+    "oil"
+  ],
+  "buildings": {
+    "services_office": 1,
+    "oil_well": 1
+  },
+  "control": {
+    "rus": 1
+  }
+}

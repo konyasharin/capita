@@ -1,111 +1,97 @@
 namespace Capita.Core.Model;
 
 /// <summary>
-/// Игровой мир: определения + состояние, сшитые в рабочую структуру для симуляции.
-/// Конструктор принимает уже загруженные данные (так мир тестируем без папки data),
-/// сид RNG — параметр рантайма, а не данных.
+/// Игровой мир: контент (products/buildings) + состояние (regions/countries) в одной рабочей структуре.
+/// Регионы уже цельные (из сценария) — склейка def+state не нужна. Владение — в <see cref="Region.Control"/>.
+/// Конструктор принимает уже загруженные данные (тестируемо); сид RNG — параметр рантайма.
 /// </summary>
 public sealed class World
 {
-    /// <summary>Определения построек по id (неизменяемы).</summary>
-    public Dictionary<string, Building> Buildings { get; }
+    // --- контент (неизменяемый, общий для сценариев) ---
+    /// <summary>Определения товаров по id.</summary>
+    public IReadOnlyDictionary<string, Product> Products { get; }
+    /// <summary>Определения построек по id.</summary>
+    public IReadOnlyDictionary<string, Building> Buildings { get; }
 
-    /// <summary>Определения товаров по id (неизменяемы).</summary>
-    public Dictionary<string, Product> Products { get; }
+    // --- состояние (= сейв) ---
+    /// <summary>Регионы по id (цельные, из сценария).</summary>
+    public Dictionary<string, Region> Regions { get; }
+    /// <summary>Страны по id (нац. рынки + страновое состояние).</summary>
+    public Dictionary<string, Country> Countries { get; }
 
-    /// <summary>Рантайм-регионы по id: склейка def + state + владелец.</summary>
-    public Dictionary<string, WorldRegion> Regions { get; } = new();
-
-    /// <summary>Масштаб единицы мощности (из Config): множитель выпуска/занятости/входов в тике.</summary>
+    // --- параметры ---
+    /// <summary>Масштаб единицы мощности (из config): множитель выпуска/занятости/входов.</summary>
     public int CapacityScale { get; }
-
     /// <summary>База в днях для стартового склада (из сценария).</summary>
     public int StartingStockDays { get; }
-
-    /// <summary>Единственный источник случайности (детерминизм). Сид задаётся при создании мира.</summary>
+    /// <summary>Единственный источник случайности (детерминизм). Сид — из рантайма.</summary>
     public Random Rng { get; }
-
-    /// <summary>Сколько тиков (дней) симуляция уже прожила. Меняет только шаг тика.</summary>
+    /// <summary>Прожитых тиков (дней). Меняет только шаг тика через <see cref="AdvanceTick"/>.</summary>
     public int TickCount { get; private set; }
 
-    /// <summary>Рынки: countryId → (productId → Market). Нац. рынок на каждый товар в каждой стране.</summary>
-    public Dictionary<string, Dictionary<string, Market>> Markets { get; } = new();
-
-    /// <summary>Собирает мир: сохраняет определения, склеивает регионы (def+state) и строит рынки.</summary>
+    /// <summary>Собирает мир: сохраняет контент/состояние и строит нац. рынки стран.</summary>
     /// <param name="seed">Сид RNG (рантайм/сессия): фикс в тестах, random/игрок в игре.</param>
     public World(
         Config config,
         Scenario scenario,
-        Dictionary<string, Building> buildings,
         Dictionary<string, Product> products,
+        Dictionary<string, Building> buildings,
+        Dictionary<string, Region> regions,
         Dictionary<string, Country> countries,
-        Dictionary<string, Region> regionsDefs,
-        int seed
-    ) {
-        Buildings = buildings;
+        int seed)
+    {
         Products = products;
+        Buildings = buildings;
+        Regions = regions;
+        Countries = countries;
         CapacityScale = config.CapacityScale;
         StartingStockDays = scenario.StartingStockDays;
         Rng = new Random(seed);
         TickCount = 0;
 
-        BuildRegions(countries, regionsDefs);
-        BuildMarkets(countries);
+        BuildMarkets();
     }
 
-    /// <summary>Склейка по id: Region-def + RegionState + владелец → WorldRegion в <see cref="Regions"/>.</summary>
-    private void BuildRegions(Dictionary<string, Country> countries, Dictionary<string, Region> regionsDefs)
-    {
-        foreach (var country in countries.Values)
-        {
-            foreach (var regionState in country.Regions.Values)
-            {
-                Regions.Add(
-                    regionState.Id,
-                    new WorldRegion
-                    {
-                        Def = regionsDefs[regionState.Id],
-                        State = regionState,
-                        CountryId = country.Id
-                    }
-                );
-            }
-        }
-    }
+    /// <summary>Увеличивает счётчик тиков (зовёт только оркестратор тика).</summary>
+    public void AdvanceTick() => TickCount++;
 
     /// <summary>Создаёт по рынку на товар в каждой стране: цена = start_price, склад = дни × суточный выпуск (у нескладируемого 0).</summary>
-    private void BuildMarkets(Dictionary<string, Country> countries)
+    private void BuildMarkets()
     {
-        foreach (var country in countries.Values)
+        foreach (var country in Countries.Values)
         {
-            var dailyDict = CalculateDailyProduction(country.Id);
-            var countryMarkets = new Dictionary<string, Market>();
-
+            var daily = CalculateDailyProduction(country.Id);
             foreach (var product in Products.Values)
             {
-                var stock = product.Storable ? dailyDict.GetValueOrDefault(product.Id) * StartingStockDays : 0;
-                var market = new Market { ProductId = product.Id, Price = product.StartPrice, Stock = stock };
-                countryMarkets.Add(product.Id, market);
+                var stock = product.Storable ? daily.GetValueOrDefault(product.Id) * StartingStockDays : 0;
+                country.Markets[product.Id] = new Market
+                {
+                    ProductId = product.Id,
+                    Price = product.StartPrice,
+                    Stock = stock,
+                };
             }
-
-            Markets.Add(country.Id, countryMarkets);
         }
     }
 
-    /// <summary>Суточный выпуск каждого товара в стране одним проходом по постройкам всех её регионов. Ключ = id товара.</summary>
-    private Dictionary<string, double> CalculateDailyProduction(string countryId)
+    /// <summary>
+    /// Суточный выпуск каждого товара, приходящийся на страну: по всем регионам, где она контролирует долю,
+    /// берётся доля × выпуск. Один проход по постройкам. Ключ = id товара.
+    /// </summary>
+    public Dictionary<string, double> CalculateDailyProduction(string countryId)
     {
         var result = new Dictionary<string, double>();
 
-        foreach (var region in Regions.Values.Where(region => region.CountryId == countryId))
+        foreach (var region in Regions.Values)
         {
-            foreach (var (buildingId, capacity) in region.State.Buildings)
+            var share = region.Control.GetValueOrDefault(countryId);
+            if (share <= 0) continue;
+
+            foreach (var (buildingId, capacity) in region.Buildings)
             {
-                var scaled = capacity * CapacityScale;
+                var scaled = capacity * CapacityScale * share;
                 foreach (var (productId, perLine) in Buildings[buildingId].Outputs)
-                {
                     result[productId] = result.GetValueOrDefault(productId) + scaled * perLine;
-                }
             }
         }
 

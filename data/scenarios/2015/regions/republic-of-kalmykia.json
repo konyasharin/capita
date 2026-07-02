@@ -1,0 +1,20 @@
+{
+  "id": "republic-of-kalmykia",
+  "crop_suitability": {
+    "grain": 0.9,
+    "cotton": 0.1
+  },
+  "population": 280564,
+  "labor_force": 140282,
+  "deposits": [],
+  "buildings": {
+    "services_office": 8,
+    "food_plant": 3,
+    "power_plant": 2,
+    "grain_farm": 3,
+    "textile_mill": 1
+  },
+  "control": {
+    "rus": 1
+  }
+}

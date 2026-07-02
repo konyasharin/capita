@@ -1,0 +1,19 @@
+{
+  "id": "novgorod-oblast",
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0
+  },
+  "population": 618708,
+  "labor_force": 309354,
+  "deposits": [],
+  "buildings": {
+    "services_office": 24,
+    "food_plant": 7,
+    "power_plant": 6,
+    "grain_farm": 3
+  },
+  "control": {
+    "rus": 1
+  }
+}

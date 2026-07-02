@@ -4,7 +4,7 @@ namespace Capita.Core.Model;
 /// Глобальные параметры сценария (scenarios/{date}/scenario.json) — состояние мира на дату.
 /// НЕ содержит: выбор страны игроком, сид RNG, capacity_scale (это сессия/конфиг).
 /// </summary>
-public class Scenario : IHasId
+public sealed class Scenario : IHasId
 {
     /// <summary>Id сценария, напр. "2015".</summary>
     public string Id { get; init; } = "";

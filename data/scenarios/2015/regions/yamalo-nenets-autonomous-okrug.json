@@ -1,0 +1,23 @@
+{
+  "id": "yamalo-nenets-autonomous-okrug",
+  "crop_suitability": {
+    "grain": 0.1,
+    "cotton": 0
+  },
+  "population": 539985,
+  "labor_force": 269993,
+  "deposits": [
+    "oil"
+  ],
+  "buildings": {
+    "services_office": 16,
+    "food_plant": 5,
+    "power_plant": 4,
+    "plastics_plant": 3,
+    "oil_well": 10,
+    "grain_farm": 1
+  },
+  "control": {
+    "rus": 1
+  }
+}

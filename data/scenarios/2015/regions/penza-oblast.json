@@ -1,0 +1,21 @@
+{
+  "id": "penza-oblast",
+  "crop_suitability": {
+    "grain": 0.9,
+    "cotton": 0
+  },
+  "population": 1355618,
+  "labor_force": 677809,
+  "deposits": [],
+  "buildings": {
+    "services_office": 39,
+    "food_plant": 12,
+    "power_plant": 10,
+    "machine_factory": 6,
+    "clothing_factory": 3,
+    "grain_farm": 16
+  },
+  "control": {
+    "rus": 1
+  }
+}

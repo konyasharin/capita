@@ -1,0 +1,21 @@
+{
+  "id": "kaliningrad-oblast",
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0
+  },
+  "population": 968944,
+  "labor_force": 484472,
+  "deposits": [],
+  "buildings": {
+    "services_office": 33,
+    "food_plant": 10,
+    "power_plant": 9,
+    "machine_factory": 5,
+    "clothing_factory": 2,
+    "grain_farm": 4
+  },
+  "control": {
+    "rus": 1
+  }
+}

@@ -1,20 +1,27 @@
 using Capita.Core.Data;
 using Capita.Core.Model;
 
+const string scenarioId = "2015";
+const int seed = 20150101;
+
 var world = new World(
     DataLoader.LoadConfig(),
-    DataLoader.LoadScenarios()["2015"],
-    DataLoader.LoadBuildings(),
+    DataLoader.LoadScenario(scenarioId),
     DataLoader.LoadProducts(),
-    DataLoader.LoadCountries("2015"),
-    DataLoader.LoadRegions(),
-    20150101
+    DataLoader.LoadBuildings(),
+    DataLoader.LoadRegions(scenarioId),
+    DataLoader.LoadCountries(scenarioId),
+    seed
 );
 
-Console.WriteLine($"World: {world.Regions.Count} regions, scale={world.CapacityScale}, stock_days={world.StartingStockDays}, tick={world.TickCount}");
+Console.WriteLine($"World: {world.Regions.Count} regions, {world.Countries.Count} countries, " +
+                  $"{world.Products.Count} products, scale={world.CapacityScale}, tick={world.TickCount}");
 
-var rus = world.Markets["rus"];
-Console.WriteLine($"markets[rus]: {rus.Count}");
-Console.WriteLine($"steel:       price={rus["steel"].Price} stock={rus["steel"].Stock:N0}");
-Console.WriteLine($"food:        price={rus["food"].Price} stock={rus["food"].Stock:N0}");
-Console.WriteLine($"electricity: price={rus["electricity"].Price} stock={rus["electricity"].Stock} (non-storable → 0)");
+var moscow = world.Regions["moscow"];
+Console.WriteLine($"moscow: control=[{string.Join(", ", moscow.Control.Select(c => $"{c.Key}:{c.Value}"))}] " +
+                  $"grain_suit={moscow.CropSuitability.GetValueOrDefault("grain")} pop={moscow.Population:N0} " +
+                  $"services_office={moscow.Buildings.GetValueOrDefault("services_office")}");
+
+var rus = world.Countries["rus"];
+Console.WriteLine($"rus markets: {rus.Markets.Count} | steel price={rus.Markets["steel"].Price} stock={rus.Markets["steel"].Stock:N0} | " +
+                  $"electricity stock={rus.Markets["electricity"].Stock}");

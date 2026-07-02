@@ -1,0 +1,19 @@
+{
+  "id": "republic-of-mari-el",
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0
+  },
+  "population": 687435,
+  "labor_force": 343718,
+  "deposits": [],
+  "buildings": {
+    "services_office": 26,
+    "food_plant": 8,
+    "power_plant": 7,
+    "grain_farm": 3
+  },
+  "control": {
+    "rus": 1
+  }
+}

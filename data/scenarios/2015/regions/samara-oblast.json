@@ -1,0 +1,26 @@
+{
+  "id": "samara-oblast",
+  "crop_suitability": {
+    "grain": 0.9,
+    "cotton": 0
+  },
+  "population": 3212676,
+  "labor_force": 1606338,
+  "deposits": [
+    "oil"
+  ],
+  "buildings": {
+    "services_office": 71,
+    "food_plant": 21,
+    "power_plant": 19,
+    "machine_factory": 11,
+    "clothing_factory": 5,
+    "car_factory": 5,
+    "plastics_plant": 13,
+    "oil_well": 42,
+    "grain_farm": 29
+  },
+  "control": {
+    "rus": 1
+  }
+}

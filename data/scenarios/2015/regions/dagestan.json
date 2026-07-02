@@ -1,0 +1,24 @@
+{
+  "id": "dagestan",
+  "crop_suitability": {
+    "grain": 0.9,
+    "cotton": 0.1
+  },
+  "population": 2990371,
+  "labor_force": 1495186,
+  "deposits": [],
+  "buildings": {
+    "services_office": 79,
+    "food_plant": 24,
+    "power_plant": 21,
+    "machine_factory": 12,
+    "clothing_factory": 5,
+    "car_factory": 6,
+    "grain_farm": 32,
+    "cotton_farm": 1,
+    "textile_mill": 6
+  },
+  "control": {
+    "rus": 1
+  }
+}

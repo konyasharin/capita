@@ -1,0 +1,21 @@
+{
+  "id": "chuvash-republic",
+  "crop_suitability": {
+    "grain": 0.9,
+    "cotton": 0
+  },
+  "population": 1238071,
+  "labor_force": 619036,
+  "deposits": [],
+  "buildings": {
+    "services_office": 35,
+    "food_plant": 11,
+    "power_plant": 10,
+    "machine_factory": 5,
+    "clothing_factory": 2,
+    "grain_farm": 14
+  },
+  "control": {
+    "rus": 1
+  }
+}

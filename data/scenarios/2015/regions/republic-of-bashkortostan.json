@@ -1,0 +1,26 @@
+{
+  "id": "republic-of-bashkortostan",
+  "crop_suitability": {
+    "grain": 0.9,
+    "cotton": 0
+  },
+  "population": 4071064,
+  "labor_force": 2035532,
+  "deposits": [
+    "oil"
+  ],
+  "buildings": {
+    "services_office": 89,
+    "food_plant": 27,
+    "power_plant": 24,
+    "machine_factory": 14,
+    "clothing_factory": 6,
+    "car_factory": 6,
+    "plastics_plant": 16,
+    "oil_well": 54,
+    "grain_farm": 36
+  },
+  "control": {
+    "rus": 1
+  }
+}

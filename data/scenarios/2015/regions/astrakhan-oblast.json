@@ -1,0 +1,27 @@
+{
+  "id": "astrakhan-oblast",
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0.3
+  },
+  "population": 1021287,
+  "labor_force": 510644,
+  "deposits": [
+    "oil"
+  ],
+  "buildings": {
+    "services_office": 26,
+    "food_plant": 8,
+    "power_plant": 7,
+    "machine_factory": 4,
+    "clothing_factory": 2,
+    "plastics_plant": 5,
+    "oil_well": 15,
+    "grain_farm": 3,
+    "cotton_farm": 1,
+    "textile_mill": 2
+  },
+  "control": {
+    "rus": 1
+  }
+}

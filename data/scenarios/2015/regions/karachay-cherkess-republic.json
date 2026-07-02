@@ -1,0 +1,20 @@
+{
+  "id": "karachay-cherkess-republic",
+  "crop_suitability": {
+    "grain": 0.9,
+    "cotton": 0.1
+  },
+  "population": 469029,
+  "labor_force": 234515,
+  "deposits": [],
+  "buildings": {
+    "services_office": 14,
+    "food_plant": 4,
+    "power_plant": 4,
+    "grain_farm": 6,
+    "textile_mill": 1
+  },
+  "control": {
+    "rus": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "chukotka-autonomous-okrug",
+  "crop_suitability": {
+    "grain": 0.1,
+    "cotton": 0
+  },
+  "population": 50540,
+  "labor_force": 25270,
+  "deposits": [
+    "coal"
+  ],
+  "buildings": {
+    "services_office": 2,
+    "coal_mine": 1
+  },
+  "control": {
+    "rus": 1
+  }
+}

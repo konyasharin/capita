@@ -1,0 +1,26 @@
+{
+  "id": "orenburg-oblast",
+  "crop_suitability": {
+    "grain": 0.9,
+    "cotton": 0
+  },
+  "population": 2001110,
+  "labor_force": 1000555,
+  "deposits": [
+    "oil"
+  ],
+  "buildings": {
+    "services_office": 44,
+    "food_plant": 13,
+    "power_plant": 12,
+    "machine_factory": 7,
+    "clothing_factory": 3,
+    "car_factory": 3,
+    "plastics_plant": 8,
+    "oil_well": 26,
+    "grain_farm": 18
+  },
+  "control": {
+    "rus": 1
+  }
+}

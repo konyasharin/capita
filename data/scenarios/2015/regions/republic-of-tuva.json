@@ -1,0 +1,23 @@
+{
+  "id": "republic-of-tuva",
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0
+  },
+  "population": 313777,
+  "labor_force": 156889,
+  "deposits": [
+    "coal"
+  ],
+  "buildings": {
+    "services_office": 9,
+    "food_plant": 3,
+    "power_plant": 2,
+    "steel_mill": 2,
+    "coal_mine": 3,
+    "grain_farm": 1
+  },
+  "control": {
+    "rus": 1
+  }
+}

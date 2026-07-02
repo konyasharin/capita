@@ -1,0 +1,19 @@
+{
+  "id": "oryol-oblast",
+  "crop_suitability": {
+    "grain": 0.9,
+    "cotton": 0
+  },
+  "population": 765231,
+  "labor_force": 382616,
+  "deposits": [],
+  "buildings": {
+    "services_office": 24,
+    "food_plant": 7,
+    "power_plant": 6,
+    "grain_farm": 10
+  },
+  "control": {
+    "rus": 1
+  }
+}

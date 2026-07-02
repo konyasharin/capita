@@ -1,0 +1,21 @@
+{
+  "id": "tambov-oblast",
+  "crop_suitability": {
+    "grain": 0.9,
+    "cotton": 0
+  },
+  "population": 1062421,
+  "labor_force": 531211,
+  "deposits": [],
+  "buildings": {
+    "services_office": 30,
+    "food_plant": 9,
+    "power_plant": 8,
+    "machine_factory": 5,
+    "clothing_factory": 2,
+    "grain_farm": 12
+  },
+  "control": {
+    "rus": 1
+  }
+}

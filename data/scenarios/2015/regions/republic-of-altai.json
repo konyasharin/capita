@@ -1,0 +1,19 @@
+{
+  "id": "republic-of-altai",
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0
+  },
+  "population": 213703,
+  "labor_force": 106852,
+  "deposits": [],
+  "buildings": {
+    "services_office": 8,
+    "food_plant": 2,
+    "power_plant": 2,
+    "grain_farm": 1
+  },
+  "control": {
+    "rus": 1
+  }
+}

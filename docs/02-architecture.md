@@ -67,12 +67,14 @@ capita/                          # корень: Godot-проект + git + ре
 ├─ capita.csproj                 # Godot сгенерит при первом C#-скрипте (проект "вид"/игра)
 ├─ scenes/                       # сцены Godot (.tscn) — появятся в фазе 1
 ├─ scripts/                      # C#-скрипты нод (ТОЛЬКО вид + ввод)
-├─ data/                         # JSON-данные (товары, постройки, техи, страны)
-│  ├─ products/  buildings/  tech/  countries/  locales/
+├─ data/                         # JSON-данные (см. 07-data-schema, 08-core-architecture)
+│  ├─ products/  buildings/       # глобальный контент
+│  ├─ config.json  locales/
+│  └─ scenarios/<date>/           # мир на дату: scenario.json + regions/ + countries/
 ├─ docs/                         # эти документы
 └─ src/
    ├─ Capita.Core/               # ★ чистый C#, ядро симуляции (нет ссылок на Godot)
-   │  ├─ Model/                  # World, Region, Building, Market, Product, Government, CentralBank…
+   │  ├─ Model/                  # World, Region, Country, Market, Product, Building… (см. 08-core-architecture)
    │  ├─ Systems/                # ProductionSystem, MarketSystem, MonetarySystem, TechSystem…
    │  ├─ Data/                   # загрузчики JSON + definitions
    │  ├─ Commands/               # команды игрока (паттерн Command) для детерминизма/реплея

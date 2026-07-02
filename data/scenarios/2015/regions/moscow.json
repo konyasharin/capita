@@ -1,0 +1,22 @@
+{
+  "id": "moscow",
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0
+  },
+  "population": 12197596,
+  "labor_force": 6098798,
+  "deposits": [],
+  "buildings": {
+    "services_office": 397,
+    "food_plant": 119,
+    "power_plant": 107,
+    "machine_factory": 61,
+    "clothing_factory": 27,
+    "car_factory": 29,
+    "grain_farm": 45
+  },
+  "control": {
+    "rus": 1
+  }
+}

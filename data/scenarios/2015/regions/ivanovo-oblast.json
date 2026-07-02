@@ -1,0 +1,21 @@
+{
+  "id": "ivanovo-oblast",
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0
+  },
+  "population": 1036909,
+  "labor_force": 518455,
+  "deposits": [],
+  "buildings": {
+    "services_office": 35,
+    "food_plant": 11,
+    "power_plant": 10,
+    "machine_factory": 5,
+    "clothing_factory": 2,
+    "grain_farm": 4
+  },
+  "control": {
+    "rus": 1
+  }
+}

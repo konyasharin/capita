@@ -4,7 +4,7 @@ namespace Capita.Core.Model;
 /// Национальный рынок одного товара (на страну). Хранит цену и склад между тиками
 /// и буферы спроса/предложения за текущий тик.
 /// </summary>
-public class Market
+public sealed class Market
 {
     /// <summary>id товара этого рынка.</summary>
     public required string ProductId { get; init; }

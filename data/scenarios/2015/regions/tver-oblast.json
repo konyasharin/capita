@@ -1,0 +1,21 @@
+{
+  "id": "tver-oblast",
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0
+  },
+  "population": 1315071,
+  "labor_force": 657536,
+  "deposits": [],
+  "buildings": {
+    "services_office": 45,
+    "food_plant": 13,
+    "power_plant": 12,
+    "machine_factory": 7,
+    "clothing_factory": 3,
+    "grain_farm": 5
+  },
+  "control": {
+    "rus": 1
+  }
+}

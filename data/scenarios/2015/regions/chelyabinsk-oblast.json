@@ -1,0 +1,28 @@
+{
+  "id": "chelyabinsk-oblast",
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0
+  },
+  "population": 3497274,
+  "labor_force": 1748637,
+  "deposits": [
+    "coal",
+    "iron_ore"
+  ],
+  "buildings": {
+    "services_office": 81,
+    "food_plant": 24,
+    "power_plant": 22,
+    "machine_factory": 12,
+    "clothing_factory": 5,
+    "car_factory": 6,
+    "steel_mill": 19,
+    "coal_mine": 27,
+    "iron_mine": 22,
+    "grain_farm": 9
+  },
+  "control": {
+    "rus": 1
+  }
+}

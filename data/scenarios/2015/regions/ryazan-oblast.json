@@ -1,0 +1,21 @@
+{
+  "id": "ryazan-oblast",
+  "crop_suitability": {
+    "grain": 0.9,
+    "cotton": 0
+  },
+  "population": 1135438,
+  "labor_force": 567719,
+  "deposits": [],
+  "buildings": {
+    "services_office": 32,
+    "food_plant": 10,
+    "power_plant": 9,
+    "machine_factory": 5,
+    "clothing_factory": 2,
+    "grain_farm": 13
+  },
+  "control": {
+    "rus": 1
+  }
+}

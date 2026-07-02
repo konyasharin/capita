@@ -1,0 +1,21 @@
+{
+  "id": "arkhangelsk-oblast",
+  "crop_suitability": {
+    "grain": 0.1,
+    "cotton": 0
+  },
+  "population": 1130240,
+  "labor_force": 565120,
+  "deposits": [],
+  "buildings": {
+    "services_office": 41,
+    "food_plant": 12,
+    "power_plant": 11,
+    "machine_factory": 6,
+    "clothing_factory": 3,
+    "grain_farm": 2
+  },
+  "control": {
+    "rus": 1
+  }
+}

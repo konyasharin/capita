@@ -1,0 +1,21 @@
+{
+  "id": "ulyanovsk-oblast",
+  "crop_suitability": {
+    "grain": 0.9,
+    "cotton": 0
+  },
+  "population": 1262549,
+  "labor_force": 631275,
+  "deposits": [],
+  "buildings": {
+    "services_office": 36,
+    "food_plant": 11,
+    "power_plant": 10,
+    "machine_factory": 6,
+    "clothing_factory": 2,
+    "grain_farm": 15
+  },
+  "control": {
+    "rus": 1
+  }
+}

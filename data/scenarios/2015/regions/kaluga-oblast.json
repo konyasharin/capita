@@ -1,0 +1,21 @@
+{
+  "id": "kaluga-oblast",
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0
+  },
+  "population": 1010486,
+  "labor_force": 505243,
+  "deposits": [],
+  "buildings": {
+    "services_office": 35,
+    "food_plant": 10,
+    "power_plant": 9,
+    "machine_factory": 5,
+    "clothing_factory": 2,
+    "grain_farm": 4
+  },
+  "control": {
+    "rus": 1
+  }
+}

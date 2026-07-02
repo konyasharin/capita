@@ -1,0 +1,22 @@
+{
+  "id": "altai-krai",
+  "crop_suitability": {
+    "grain": 0.9,
+    "cotton": 0
+  },
+  "population": 2384812,
+  "labor_force": 1192406,
+  "deposits": [],
+  "buildings": {
+    "services_office": 65,
+    "food_plant": 20,
+    "power_plant": 18,
+    "machine_factory": 10,
+    "clothing_factory": 4,
+    "car_factory": 5,
+    "grain_farm": 26
+  },
+  "control": {
+    "rus": 1
+  }
+}

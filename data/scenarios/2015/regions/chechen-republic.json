@@ -1,0 +1,22 @@
+{
+  "id": "chechen-republic",
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0.1
+  },
+  "population": 1370268,
+  "labor_force": 685134,
+  "deposits": [],
+  "buildings": {
+    "services_office": 45,
+    "food_plant": 13,
+    "power_plant": 12,
+    "machine_factory": 7,
+    "clothing_factory": 3,
+    "grain_farm": 5,
+    "textile_mill": 3
+  },
+  "control": {
+    "rus": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "republic-of-khakassia",
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0
+  },
+  "population": 535796,
+  "labor_force": 267898,
+  "deposits": [
+    "coal",
+    "iron_ore"
+  ],
+  "buildings": {
+    "services_office": 14,
+    "food_plant": 4,
+    "power_plant": 4,
+    "steel_mill": 3,
+    "coal_mine": 5,
+    "iron_mine": 4,
+    "grain_farm": 2
+  },
+  "control": {
+    "rus": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "murmansk-oblast",
+  "crop_suitability": {
+    "grain": 0.1,
+    "cotton": 0
+  },
+  "population": 766281,
+  "labor_force": 383141,
+  "deposits": [
+    "iron_ore"
+  ],
+  "buildings": {
+    "services_office": 24,
+    "food_plant": 7,
+    "power_plant": 6,
+    "steel_mill": 6,
+    "iron_mine": 6,
+    "grain_farm": 1
+  },
+  "control": {
+    "rus": 1
+  }
+}

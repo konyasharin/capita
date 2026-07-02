@@ -1,0 +1,26 @@
+{
+  "id": "udmurt-republic",
+  "crop_suitability": {
+    "grain": 0.25,
+    "cotton": 0
+  },
+  "population": 1517164,
+  "labor_force": 758582,
+  "deposits": [
+    "oil"
+  ],
+  "buildings": {
+    "services_office": 38,
+    "food_plant": 11,
+    "power_plant": 10,
+    "machine_factory": 6,
+    "clothing_factory": 3,
+    "car_factory": 3,
+    "plastics_plant": 7,
+    "oil_well": 23,
+    "grain_farm": 4
+  },
+  "control": {
+    "rus": 1
+  }
+}

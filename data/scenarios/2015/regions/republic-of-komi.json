@@ -1,0 +1,28 @@
+{
+  "id": "republic-of-komi",
+  "crop_suitability": {
+    "grain": 0.1,
+    "cotton": 0
+  },
+  "population": 864424,
+  "labor_force": 432212,
+  "deposits": [
+    "oil",
+    "coal"
+  ],
+  "buildings": {
+    "services_office": 19,
+    "food_plant": 6,
+    "power_plant": 5,
+    "machine_factory": 3,
+    "clothing_factory": 1,
+    "steel_mill": 5,
+    "plastics_plant": 3,
+    "oil_well": 11,
+    "coal_mine": 6,
+    "grain_farm": 1
+  },
+  "control": {
+    "rus": 1
+  }
+}

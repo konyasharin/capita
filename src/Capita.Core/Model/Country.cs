@@ -1,14 +1,15 @@
 namespace Capita.Core.Model;
 
 /// <summary>
-/// Страна в сценарии (countries/{code}/country.json + regions/). Форма ЗАГРУЗКИ состояния:
-/// контролёр + его регионы. В рантайме владение переносится на <see cref="WorldRegion.CountryId"/>.
+/// Страна — рантайм-сущность (грузится из scenarios/{id}/countries/{code}.json).
+/// Регионами НЕ владеет напрямую — владение живёт в <see cref="Region.Control"/>.
+/// Держит своё страновое состояние: нац. рынки (позже — казна, правительство, ЦБ).
 /// </summary>
 public sealed class Country : IHasId
 {
-    /// <summary>Код страны (= имя папки), напр. "rus". Де-факто контролёр своих регионов.</summary>
+    /// <summary>Код страны, напр. "rus".</summary>
     public string Id { get; init; } = "";
 
-    /// <summary>Состояния регионов, которыми страна владеет на старте: ключ = id региона.</summary>
-    public Dictionary<string, RegionState> Regions { get; init; } = [];
+    /// <summary>Нац. рынок на товар: productId → Market. Строится в World при сборке.</summary>
+    public Dictionary<string, Market> Markets { get; } = new();
 }
